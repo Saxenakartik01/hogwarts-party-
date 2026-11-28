@@ -1,0 +1,330 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Harry P';
+  src: url('/fonts/HarryP.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --font-display: 'Cinzel', Georgia, serif;
+    --font-decorative: 'Cinzel Decorative', 'Cinzel', serif;
+    --font-serif: 'Cormorant Garamond', Georgia, serif;
+    --font-script: 'Great Vibes', cursive;
+  }
+
+  html,
+  body {
+    max-width: 100%;
+    overflow-x: clip;
+    background-color: #050914;
+    color: #f3e7cf;
+    font-family: var(--font-serif);
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-decorative {
+  font-family: var(--font-decorative);
+}
+
+.font-serif-body {
+  font-family: var(--font-serif);
+}
+
+.font-script {
+  font-family: var(--font-script);
+}
+
+.font-harry {
+  font-family: 'Harry P', 'Cinzel Decorative', Georgia, serif;
+  letter-spacing: 0.025em;
+}
+
+/* Antique Gold Metallic Typography */
+.text-gold-gradient {
+  background: linear-gradient(
+    180deg,
+    #fff4cc 0%,
+    #e5c158 38%,
+    #c8962e 72%,
+    #f2d57c 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 2px 10px rgba(212, 175, 55, 0.35));
+}
+
+.text-icy-gradient {
+  background: linear-gradient(
+    180deg,
+    #ffffff 0%,
+    #c9ebff 45%,
+    #78c5f5 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 0 14px rgba(125, 211, 252, 0.55));
+}
+
+/* Vintage Gold Plaque Button */
+.btn-antique-plaque {
+  background: linear-gradient(180deg, #e5c675 0%, #b98b32 45%, #8f6319 100%);
+  box-shadow:
+    inset 0 1px 1px rgba(255, 249, 224, 0.8),
+    inset 0 -2px 4px rgba(56, 33, 5, 0.7),
+    0 6px 24px rgba(0, 0, 0, 0.65),
+    0 0 22px rgba(212, 175, 55, 0.35);
+  border: 1px solid #f2d98d;
+  color: #1d1104;
+}
+
+.btn-antique-plaque:hover {
+  background: linear-gradient(180deg, #f3da91 0%, #cca042 48%, #a2721f 100%);
+  box-shadow:
+    inset 0 1px 2px rgba(255, 252, 235, 0.95),
+    0 8px 30px rgba(0, 0, 0, 0.75),
+    0 0 34px rgba(229, 193, 88, 0.65);
+}
+
+/* Icy Patronus Plaque Button */
+.btn-patronus-plaque {
+  background: linear-gradient(180deg, rgba(169, 219, 250, 0.92) 0%, rgba(105, 174, 222, 0.9) 55%, rgba(58, 118, 172, 0.94) 100%);
+  box-shadow:
+    inset 0 1px 2px rgba(255, 255, 255, 0.9),
+    inset 0 -2px 5px rgba(15, 42, 74, 0.7),
+    0 0 28px rgba(125, 211, 252, 0.55),
+    0 8px 25px rgba(0, 0, 0, 0.6);
+  border: 1.5px solid rgba(218, 243, 255, 0.88);
+  color: #08182b;
+}
+
+.btn-patronus-plaque:hover {
+  box-shadow:
+    inset 0 1px 3px rgba(255, 255, 255, 1),
+    0 0 42px rgba(147, 224, 255, 0.9),
+    0 10px 30px rgba(0, 0, 0, 0.7);
+}
+
+/* Crimson Wax Button */
+.btn-crimson-seal {
+  background: linear-gradient(180deg, #8b261d 0%, #61150e 60%, #440c07 100%);
+  border: 1.5px solid #d4af37;
+  box-shadow:
+    inset 0 1px 1px rgba(255, 200, 180, 0.4),
+    0 6px 20px rgba(0, 0, 0, 0.6),
+    0 0 18px rgba(180, 48, 35, 0.45);
+  color: #f6e7c8;
+}
+
+.btn-crimson-seal:hover {
+  background: linear-gradient(180deg, #a22d22 0%, #751910 60%, #520f09 100%);
+  box-shadow:
+    inset 0 1px 2px rgba(255, 215, 190, 0.6),
+    0 8px 24px rgba(0, 0, 0, 0.7),
+    0 0 28px rgba(212, 175, 55, 0.55);
+}
+
+/* Torn deckled parchment scroll mask */
+.parchment-deckled {
+  clip-path: polygon(
+    0% 1.2%, 3% 0.3%, 7% 1.1%, 12% 0.2%, 18% 0.9%, 24% 0.1%, 31% 0.8%, 38% 0.2%,
+    45% 1%, 52% 0.2%, 60% 0.9%, 67% 0.1%, 74% 0.8%, 82% 0.2%, 89% 1.1%, 95% 0.3%,
+    100% 1%, 99.2% 7%, 100% 15%, 99.1% 24%, 100% 33%, 99.3% 43%, 100% 54%, 99.2% 65%,
+    100% 76%, 99.1% 87%, 100% 98.8%, 96% 99.7%, 90% 98.9%, 83% 99.8%, 76% 99%,
+    68% 99.7%, 60% 98.9%, 52% 99.8%, 44% 99%, 36% 99.7%, 28% 98.9%, 20% 99.8%,
+    13% 99%, 6% 99.7%, 0% 98.9%, 0.8% 90%, 0% 80%, 0.7% 70%, 0% 59%, 0.8% 48%,
+    0% 36%, 0.7% 25%, 0% 14%, 0.6% 6%
+  );
+}
+
+/* Continuous Ambient Keyframes */
+@keyframes auroraShift {
+  0%, 100% {
+    opacity: 0.38;
+    transform: translateX(-3%) skewX(-4deg) scaleY(1);
+  }
+  50% {
+    opacity: 0.65;
+    transform: translateX(3%) skewX(4deg) scaleY(1.08);
+  }
+}
+
+@keyframes mistDrift {
+  0% {
+    transform: translateX(-6%) translateY(0);
+    opacity: 0.35;
+  }
+  50% {
+    transform: translateX(5%) translateY(-8px);
+    opacity: 0.55;
+  }
+  100% {
+    transform: translateX(-6%) translateY(0);
+    opacity: 0.35;
+  }
+}
+
+@keyframes kenBurnsSlow {
+  0% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: scale(1.07) translate3d(0, -1%, 0);
+  }
+  100% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+}
+
+@keyframes wingBeatLeft {
+  0%, 100% {
+    transform: perspective(600px) rotateX(0deg) rotateY(0deg) scaleY(1);
+  }
+  45% {
+    transform: perspective(600px) rotateX(28deg) rotateY(-12deg) scaleY(0.76);
+  }
+}
+
+@keyframes hearthGlow {
+  0%, 100% {
+    opacity: 0.48;
+    transform: scale(1);
+  }
+  33% {
+    opacity: 0.72;
+    transform: scale(1.04);
+  }
+  66% {
+    opacity: 0.54;
+    transform: scale(0.98);
+  }
+}
+
+@keyframes broomSweepRight {
+  0% {
+    left: -86px;
+    opacity: 0;
+    transform: translate3d(0, 52px, 0) rotate(-10deg);
+  }
+  6.5% {
+    opacity: 0.96;
+    transform: translate3d(0, 42px, 0) rotate(-9deg);
+  }
+  29% {
+    transform: translate3d(0, 14px, 0) rotate(-7deg);
+  }
+  53% {
+    transform: translate3d(0, -18px, 0) rotate(-9deg);
+  }
+  75% {
+    opacity: 0.96;
+  }
+  81.8% {
+    left: calc(100% + 26px);
+    opacity: 0;
+    transform: translate3d(0, -44px, 0) rotate(-11deg);
+  }
+  82%,
+  100% {
+    left: -86px;
+    opacity: 0;
+    transform: translate3d(0, 52px, 0) rotate(-10deg);
+  }
+}
+
+.animate-aurora {
+  animation: auroraShift 12s ease-in-out infinite;
+}
+
+.animate-mist {
+  animation: mistDrift 18s ease-in-out infinite;
+}
+
+.animate-ken-burns {
+  animation: kenBurnsSlow 26s ease-in-out infinite;
+}
+
+.animate-hearth {
+  animation: hearthGlow 3.2s ease-in-out infinite;
+}
+
+.animate-broom-cruise {
+  animation: broomSweepRight 11s linear -1.3s infinite;
+}
+
+@keyframes candleBloomFlicker {
+  0%, 100% {
+    opacity: 0.42;
+    transform: scale(0.94);
+  }
+  22% {
+    opacity: 0.78;
+    transform: scale(1.09);
+  }
+  47% {
+    opacity: 0.52;
+    transform: scale(0.98);
+  }
+  71% {
+    opacity: 0.85;
+    transform: scale(1.13);
+  }
+  88% {
+    opacity: 0.58;
+    transform: scale(1.01);
+  }
+}
+
+@keyframes candleFlameDance {
+  0%, 100% {
+    opacity: 0.72;
+    transform: rotate(-2deg) scaleX(0.94) scaleY(0.92);
+  }
+  25% {
+    opacity: 0.98;
+    transform: rotate(3deg) scaleX(1.05) scaleY(1.14);
+  }
+  52% {
+    opacity: 0.65;
+    transform: rotate(-4deg) scaleX(0.9) scaleY(0.88);
+  }
+  78% {
+    opacity: 1;
+    transform: rotate(2deg) scaleX(1.04) scaleY(1.18);
+  }
+}
+
+.animate-candle-halo {
+  animation: candleBloomFlicker 2.6s ease-in-out infinite;
+}
+
+.animate-candle-flame {
+  animation: candleFlameDance 1.85s ease-in-out infinite;
+}
+
+.safe-pb {
+  padding-bottom: max(1rem, env(safe-area-inset-bottom));
+}
+
+.safe-pt {
+  padding-top: max(0.75rem, env(safe-area-inset-top));
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
